@@ -1,0 +1,18 @@
+# ACCESS INFO — Tojjar V5
+# CORRIGÉ A05 SEC-001 : Credentials supprimés de ce fichier
+# Les credentials de production sont dans le fichier .env (non commité)
+
+## Comptes de test (DÉVELOPPEMENT UNIQUEMENT)
+# Voir : backend/.env.example pour la configuration
+# Les mots de passe doivent être changés AVANT tout déploiement
+
+## Architecture
+- Frontend : React 18 + Vite (port 3000 en dev)
+- Backend  : Laravel 11 (port 8000 en dev)
+- DB       : MySQL 8.0
+- Cache    : Redis 7
+- WebSocket: Reverb (port 8080)
+- Automation: n8n (port 5678)
+
+## Déploiement
+Voir : backend/Rapport_Migration_Serveur.md
